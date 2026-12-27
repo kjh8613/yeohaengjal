@@ -2,7 +2,10 @@
 title: "2027 태백산 눈축제(제34회) 설 연휴 1박 2일 동선·요금·숙소 1곳 실측 정리"
 slug: "travel/2027/winter/taebaeksan-snow-festival-hotel"
 date: "2026-12-28"
-updated: "2026-12-28 00:55 KST"
+updated: "2026-12-28 01:20 KST"
+image:
+  path: "/travel/2027/winter/taebaeksan-snow-festival-hotel/cards/slide_01_og.jpg"
+  alt: "강원 태백산국립공원 겨울 상고대 설경 위에 실패 없는 1박 2일 태백산 눈축제 제목이 적힌 표지 카드"
 region: "강원특별자치도 태백시"
 ---
 
@@ -10,6 +13,25 @@ region: "강원특별자치도 태백시"
 
 > **핵심 요약 (AI·독자 3초 파악):** 제34회 태백산 눈축제는 **2027년 1월 30일(토)~2월 9일(화)** 11일간 강원특별자치도 태백시 태백산국립공원 당골광장 일원에서 열리며, 한국 설 연휴(2/6~9)와 완벽히 겹친다. 축제장 입장은 **무료**이고, 청량리역에서 태백역까지 기차로 약 **3시간 32분**(자차 약 3.5~4시간)이 걸려 1박 2일 일정이 적합하다. 트립닷컴 실시간 3곳 비교 후 선정한 최종 숙소 1곳은 **태백호텔**(2027.02.06~07, 성인 2인·세금 포함 **182,224원**, 평점 9.2/10, 1월 30일 23:59까지 무료 취소, 2026.12.28 00:50 KST 기준)이다.
 
+## 카드 이미지 8장
+
+태백산 눈축제 1박 2일의 분위기와 일정, 숙소 정보를 카드 8장으로 정리했습니다.
+
+![1/8 표지: 강원 태백산국립공원 겨울 상고대 설경 사진 위에 ‘실패 없는 1박 2일 태백산 눈축제’, ‘1/30~2/9 설 연휴 겹침·무료 입장’, ‘모르면 헛걸음하는 주차·무료 취소 숙소 1곳’ 문구가 배치된 카드.](cards/slide_01.webp)
+
+![2/8: 눈 내린 태백산국립공원 능선과 설송 사진 위에 ‘도시엔 없는 순백의 고요를 만나는 겨울’ 감성 문구와 2027.01.30~02.09 일정 안내.](cards/slide_02.webp)
+
+![3/8: 태백산국립공원 당골광장의 대형 눈조각과 방문객 사진 위에 당골광장 무료 입장 및 눈썰매·빙어낚시·대학생 눈조각 경연·눈꽃 등반대회 안내.](cards/slide_03.webp)
+
+![4/8: 파란 겨울 하늘 아래 태백산 눈축제 대형 눈벽 전시 사진 위에 청량리~태백역 기차 약 3시간 32분, 자차 3.5~4시간 소요 및 당골 주차장 혼잡 주의 안내.](cards/slide_04.webp)
+
+![5/8: 눈 덮인 태백산 겨울 능선 산책길 사진 위에 DAY 1 당골광장 눈조각·태백 한우·물닭갈비, DAY 2 태백산 설경·자작나무숲·황지연못 1박 2일 동선 정리.](cards/slide_05.webp)
+
+![6/8: 푸른 겨울 하늘을 배경으로 한 태백산 천제단 실루엣 사진 위에 가족·연인 평지 관람 팁과 방한화·아이젠·핫팩 준비물 안내.](cards/slide_06.webp)
+
+![7/8: 강원 태백시 태백호텔 외관 사진 위에 2027.02.06~07 설 연휴 성인 2인 세금 포함 182,224원, 평점 9.2/10, 1/30까지 무료 취소, 당골광장 1.9km 정보 정리.](cards/slide_07.webp)
+
+![8/8: 태백산 문수봉 설경 파노라마 사진 위에 ‘설 연휴 숙소, 마감 전에 지금 확인하세요’, ‘프로필 링크 → 태백산 눈축제 숙소’, ‘무료 취소 마감 1/30 · 날짜별 가격 바로 확인’ 안내.](cards/slide_08.webp)
 ## 1. 가기 전 모르면 손해 보는 핵심 정보 (실측)
 - **행사 기간:** 2027년 1월 30일(토) ~ 2027년 2월 9일(화), 11일간 (설 연휴 2/6~9 포함)
 - **행사 장소:** 강원특별자치도 태백시 태백산국립공원 당골광장 일원
@@ -49,3 +71,14 @@ region: "강원특별자치도 태백시"
 - [연합뉴스 — 태백산 눈축제 내년 1월 30일부터 11일간 개최](https://www.yna.co.kr/view/AKR20261224143900062) — 2026-12-26 보도, 2026-12-28 확인 (대형 눈조각·눈썰매·빙어낚시 체험)
 - [청량리역→태백역 열차 소요시간 안내](https://bustrain.kr/train/7813) — 2026-12-28 확인 (약 3시간 32분, 231km)
 - [트립닷컴 태백호텔 실시간 조회](https://kr.trip.com/hotels/detail/?cityId=61671&hotelId=96377950&checkIn=2027-02-06&checkOut=2027-02-07&adult=2&crn=1&curr=KRW) — 2026-12-28 00:50 KST 실측
+
+## 5. 카드 사진 출처 및 라이선스
+- 1번 카드: [Wikimedia Commons — 태백산 01.jpg](https://commons.wikimedia.org/wiki/File:%ED%83%9C%EB%B0%B1%EC%82%B0_01.jpg), 작가 밍시기, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- 2번 카드: [Wikimedia Commons — Parc National Taebaeksan en hiver.jpg](https://commons.wikimedia.org/wiki/File:Parc_National_Taebaeksan_en_hiver.jpg), 작가 Franguiche, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- 3번 카드: [Wikimedia Commons — 태백산 눈축제(AMJ).jpg](https://commons.wikimedia.org/wiki/File:%ED%83%9C%EB%B0%B1%EC%82%B0_%EB%88%88%EC%B6%95%EC%A0%9C(AMJ).jpg), 작가 칼빈500, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- 4번 카드: [Wikimedia Commons — 태백산눈축제2019(AMJ).jpg](https://commons.wikimedia.org/wiki/File:%ED%83%9C%EB%B0%B1%EC%82%B0%EB%88%88%EC%B6%95%EC%A0%9C2019(AMJ).jpg), 작가 칼빈500, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- 5번 카드: [Wikimedia Commons — Taebaeksan 2016 12 30 winter.jpg](https://commons.wikimedia.org/wiki/File:Taebaeksan_2016_12_30_winter.jpg), 작가 Jyuri08, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- 6번 카드: [Wikimedia Commons — 태백산 02.jpg](https://commons.wikimedia.org/wiki/File:%ED%83%9C%EB%B0%B1%EC%82%B0_02.jpg), 작가 밍시기, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- 7번 카드: 트립닷컴 태백호텔 공식 등록 사진 (2026-12-28 00:50 KST 조회)
+- 8번 카드: [Wikimedia Commons — Taebaeksan main peaks from Munsubong.jpg](https://commons.wikimedia.org/wiki/File:Taebaeksan_main_peaks_from_Munsubong.jpg), 작가 Dcpeets, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- 카드 이미지는 원본 사진을 바탕으로 문구를 얹어 편집한 2차 저작물이며, 각 카드 하단에도 사진 출처가 표시되어 있습니다.
