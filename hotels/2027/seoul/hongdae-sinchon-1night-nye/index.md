@@ -20,9 +20,15 @@ image:
 
 <a href="https://click.gl/api@TAk1tjsu" rel="sponsored"><img src="/yeohaengjal/hotels/2027/seoul/hongdae-sinchon-1night-nye/cards/preview_1_urbanslow.webp" alt="1순위 어반슬로우: 침대와 테이블이 있는 객실 사진 위에 평점 9.3(리뷰 312개), 신촌 지하철역 110m, 홍대입구역 직선 1km, 미니 - 22시 체크인 / 주차 불가 / 1박만 가능, 무료 취소, 체크인 22:00 이후, 대표 투숙객 만 20세 이상, 2026.12.31~2027.01.01 1박 세금 포함 134,827원 표시."></a>
 
+<p><a href="https://click.gl/api@TAk1tjsu" rel="sponsored">1순위 어반슬로우 트립닷컴 예약 링크: https://click.gl/api@TAk1tjsu</a></p>
+
 <a href="https://click.gl/api@tcjGzrB3" rel="sponsored"><img src="/yeohaengjal/hotels/2027/seoul/hongdae-sinchon-1night-nye/cards/preview_2_sinchon_number25.webp" alt="2순위 신촌 넘버25 신촌점: 로비와 셀프 체크인 키오스크 사진 위에 평점 8.2(리뷰 160개), 신촌 지하철역 130m, 홍대입구역 직선 1km, 미니룸 - 밤 22시 체크인/주차불가/1박만 가능, 무료 취소, 체크인 22:00 이후, 3곳 중 최저 총액, 2026.12.31~2027.01.01 1박 세금 포함 121,427원 표시."></a>
 
+<p><a href="https://click.gl/api@tcjGzrB3" rel="sponsored">2순위 신촌 넘버25 신촌점 트립닷컴 예약 링크: https://click.gl/api@tcjGzrB3</a></p>
+
 <a href="https://click.gl/api@OAslzgbk" rel="sponsored"><img src="/yeohaengjal/hotels/2027/seoul/hongdae-sinchon-1night-nye/cards/preview_3_sinchon_apl_hotel.webp" alt="3순위 신촌 APL Hotel: APL HOTEL 간판이 보이는 입구 사진 위에 평점 9.1(리뷰 293개), 신촌 지하철역 280m, 홍대입구역 직선 1.1km, APL 미니 - 22시 체크인 / 주차 불가 / 1박만 가능, 무료 취소, 체크인 22:00 이후, 대표 투숙객 만 20세 이상, 2026.12.31~2027.01.01 1박 세금 포함 148,500원 표시."></a>
+
+<p><a href="https://click.gl/api@OAslzgbk" rel="sponsored">3순위 신촌 APL Hotel 트립닷컴 예약 링크: https://click.gl/api@OAslzgbk</a></p>
 
 ## 실시간 3곳 비교표
 *(조회 시각: 2026-12-28 02:39 KST / 통화 KRW / 세금·서비스료 포함 기준 / 성인 2인, 객실 1개)*

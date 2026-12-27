@@ -20,9 +20,15 @@ image:
 
 <a href="https://click.gl/api@lslv1Q0z" rel="sponsored"><img src="/yeohaengjal/hotels/2027/fukuoka/hakata-2nights-family/cards/preview_1_sg_residence_inn_hakata.webp" alt="1순위 SG 레지던스 인 하카타: 트윈 객실 사진 위에 평점 8.2(리뷰 424개), 하카타 시 지하철역 590m, 아파트(침실 1개, 금연), 무료 취소, 객실 1개·4인, 2027.01.09~01.11 2박 세금 포함 458,266원(1박 229,133원) 표시."></a>
 
+<p><a href="https://click.gl/api@lslv1Q0z" rel="sponsored">1순위 SG 레지던스 인 하카타 트립닷컴 예약 링크: https://click.gl/api@lslv1Q0z</a></p>
+
 <a href="https://click.gl/api@L9E0gHTJ" rel="sponsored"><img src="/yeohaengjal/hotels/2027/fukuoka/hakata-2nights-family/cards/preview_2_hotel_third_place_hakata.webp" alt="2순위 호텔 서드플레이스 하카타: 호텔 외관 사진 위에 평점 8.7(리뷰 923개), 하카타 시 지하철역 550m, 질문에 적어 주신 숙소, 베이직 세미 더블룸·객실 2개·전자담배 전용 흡연실, 2027.01.09~01.11 2박 객실 2개 합계 세금 포함 485,310원 표시."></a>
 
+<p><a href="https://click.gl/api@L9E0gHTJ" rel="sponsored">2순위 호텔 서드플레이스 하카타 트립닷컴 예약 링크: https://click.gl/api@L9E0gHTJ</a></p>
+
 <a href="https://click.gl/api@M189g92H" rel="sponsored"><img src="/yeohaengjal/hotels/2027/fukuoka/hakata-2nights-family/cards/preview_3_grand_residence_hakata_premier.webp" alt="3순위 그랜드 호텔 & 레지던스 하카타 프리미어: 호텔 외관 간판 사진 위에 평점 8.6(리뷰 161개), 하카타 시 지하철역 1.6km, 2026년 오픈, 트윈룸·침대 4개·객실 1개, 무료 취소 표시 없음, 2027.01.09~01.11 2박 세금 포함 449,018원(1박 224,509원) 표시."></a>
+
+<p><a href="https://click.gl/api@M189g92H" rel="sponsored">3순위 그랜드 호텔 &amp; 레지던스 하카타 프리미어 트립닷컴 예약 링크: https://click.gl/api@M189g92H</a></p>
 
 ## 실시간 3곳 비교표
 *(조회 시각: 2026-12-28 00:55 KST / 통화 KRW / 세금·서비스료 포함 기준 / 성인 2인, 어린이 2인(만 13세·16세 입력))*

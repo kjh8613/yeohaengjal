@@ -20,9 +20,15 @@ image:
 
 <a href="https://click.gl/api@X4XZYrRG" rel="sponsored"><img src="/yeohaengjal/hotels/2027/nagoya/sakae-2nights-concert/cards/preview_1_comfort_inn_nagoya_sakae.webp" alt="1순위 컴포트 인 나고야 사카에: 호텔 외관 사진 위에 평점 9.1(리뷰 1,141개), 사카에 지하철역 110m, 콤팩트 퀸룸(욕실 포함), 무료 취소, 조식 운영 안 함, 2027.01.15~01.17 2박 세금 포함 380,797원(1박 약 190,399원) 표시."></a>
 
+<p><a href="https://click.gl/api@X4XZYrRG" rel="sponsored">1순위 컴포트 인 나고야 사카에 트립닷컴 예약 링크: https://click.gl/api@X4XZYrRG</a></p>
+
 <a href="https://click.gl/api@CQ2UKsLA" rel="sponsored"><img src="/yeohaengjal/hotels/2027/nagoya/sakae-2nights-concert/cards/preview_2_sanco_inn_nagoya_nishiki.webp" alt="2순위 산코 인 나고야 니시키: 호텔 외관 사진 위에 평점 8.8(리뷰 416개), 사카에 지하철역 250m, 스탠다드 더블룸(금연), 무료 취소, 체크인 24:00까지, 3곳 중 최저 총액, 2027.01.15~01.17 2박 세금 포함 215,150원(1박 107,575원) 표시."></a>
 
+<p><a href="https://click.gl/api@CQ2UKsLA" rel="sponsored">2순위 산코 인 나고야 니시키 트립닷컴 예약 링크: https://click.gl/api@CQ2UKsLA</a></p>
+
 <a href="https://click.gl/api@S5bCjE7y" rel="sponsored"><img src="/yeohaengjal/hotels/2027/nagoya/sakae-2nights-concert/cards/preview_3_meitetsu_inn_nagoya_kanayama_annex.webp" alt="3순위 메이테츠 인 나고야 카나야마 아넥스: 메이테츠 인 간판이 보이는 외관 사진 위에 평점 9.1(리뷰 636개), 카나야마 지하철역 160m, 모더레이트룸 더블 침대(금연), 무료 취소, 체크인 24:00까지, 2027.01.15~01.17 2박 세금 포함 371,930원(1박 185,965원) 표시."></a>
+
+<p><a href="https://click.gl/api@S5bCjE7y" rel="sponsored">3순위 메이테츠 인 나고야 카나야마 아넥스 트립닷컴 예약 링크: https://click.gl/api@S5bCjE7y</a></p>
 
 ## 실시간 3곳 비교표
 *(조회 시각: 2026-12-28 02:11 KST / 통화 KRW / 세금·서비스료 포함 기준 / 성인 2인, 객실 1개)*
