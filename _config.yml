@@ -1,0 +1,6 @@
+title: "여행잘 가이드"
+url: "https://kjh8613.github.io"
+baseurl: "/yeohaengjal"
+lang: ko
+plugins:
+  - jekyll-sitemap
