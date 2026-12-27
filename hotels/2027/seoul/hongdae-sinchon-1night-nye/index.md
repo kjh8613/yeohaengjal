@@ -14,13 +14,15 @@ image:
 
 ## 호텔 카드 3장
 
-2026-12-31~2027-01-01 1박, 성인 2인, 객실 1개 기준으로 조회한 3곳의 카드입니다. 세 곳 모두 트립닷컴에서 모텔로 분류되며, 홍대입구역에서 직선거리로 약 1~1.1km 떨어진 신촌역 근처에 있습니다.
+2026-12-31부터 2027-01-01까지 1박, 성인 2인, 객실 1개 기준으로 조회한 3곳의 카드입니다. 세 곳 모두 트립닷컴에서 모텔로 분류되며, 홍대입구역에서 직선거리로 약 1km에서 1.1km 떨어진 신촌역 근처에 있습니다.
 
-![1순위 어반슬로우: 침대와 테이블이 있는 객실 사진 위에 평점 9.3(리뷰 312개), 신촌 지하철역 110m, 홍대입구역 직선 1km, 미니 - 22시 체크인 / 주차 불가 / 1박만 가능, 무료 취소, 체크인 22:00 이후, 대표 투숙객 만 20세 이상, 2026.12.31~2027.01.01 1박 세금 포함 134,827원 표시.](cards/preview_1_urbanslow.webp)
+*※ 아래 호텔 이미지와 본문의 링크는 트립닷컴(애드픽) 제휴 링크이며, 링크를 통해 예약이 진행될 경우 작성자에게 소정의 수수료가 지급될 수 있습니다.*
 
-![2순위 신촌 넘버25 신촌점: 로비와 셀프 체크인 키오스크 사진 위에 평점 8.2(리뷰 160개), 신촌 지하철역 130m, 홍대입구역 직선 1km, 미니룸 - 밤 22시 체크인/주차불가/1박만 가능, 무료 취소, 체크인 22:00 이후, 3곳 중 최저 총액, 2026.12.31~2027.01.01 1박 세금 포함 121,427원 표시.](cards/preview_2_sinchon_number25.webp)
+<a href="https://click.gl/api@TAk1tjsu" rel="sponsored"><img src="/yeohaengjal/hotels/2027/seoul/hongdae-sinchon-1night-nye/cards/preview_1_urbanslow.webp" alt="1순위 어반슬로우: 침대와 테이블이 있는 객실 사진 위에 평점 9.3(리뷰 312개), 신촌 지하철역 110m, 홍대입구역 직선 1km, 미니 - 22시 체크인 / 주차 불가 / 1박만 가능, 무료 취소, 체크인 22:00 이후, 대표 투숙객 만 20세 이상, 2026.12.31~2027.01.01 1박 세금 포함 134,827원 표시."></a>
 
-![3순위 신촌 APL Hotel: APL HOTEL 간판이 보이는 입구 사진 위에 평점 9.1(리뷰 293개), 신촌 지하철역 280m, 홍대입구역 직선 1.1km, APL 미니 - 22시 체크인 / 주차 불가 / 1박만 가능, 무료 취소, 체크인 22:00 이후, 대표 투숙객 만 20세 이상, 2026.12.31~2027.01.01 1박 세금 포함 148,500원 표시.](cards/preview_3_sinchon_apl_hotel.webp)
+<a href="https://click.gl/api@tcjGzrB3" rel="sponsored"><img src="/yeohaengjal/hotels/2027/seoul/hongdae-sinchon-1night-nye/cards/preview_2_sinchon_number25.webp" alt="2순위 신촌 넘버25 신촌점: 로비와 셀프 체크인 키오스크 사진 위에 평점 8.2(리뷰 160개), 신촌 지하철역 130m, 홍대입구역 직선 1km, 미니룸 - 밤 22시 체크인/주차불가/1박만 가능, 무료 취소, 체크인 22:00 이후, 3곳 중 최저 총액, 2026.12.31~2027.01.01 1박 세금 포함 121,427원 표시."></a>
+
+<a href="https://click.gl/api@OAslzgbk" rel="sponsored"><img src="/yeohaengjal/hotels/2027/seoul/hongdae-sinchon-1night-nye/cards/preview_3_sinchon_apl_hotel.webp" alt="3순위 신촌 APL Hotel: APL HOTEL 간판이 보이는 입구 사진 위에 평점 9.1(리뷰 293개), 신촌 지하철역 280m, 홍대입구역 직선 1.1km, APL 미니 - 22시 체크인 / 주차 불가 / 1박만 가능, 무료 취소, 체크인 22:00 이후, 대표 투숙객 만 20세 이상, 2026.12.31~2027.01.01 1박 세금 포함 148,500원 표시."></a>
 
 ## 실시간 3곳 비교표
 *(조회 시각: 2026-12-28 02:39 KST / 통화 KRW / 세금·서비스료 포함 기준 / 성인 2인, 객실 1개)*
@@ -32,9 +34,9 @@ image:
 | 3순위 | 신촌 APL Hotel | 148,500원 | 9.1 (293개) | 신촌 지하철역 280m / 홍대입구역 직선 1.1km | 무료 취소 표시, 마감 시각 미표시 / 체크인 22:00 이후 / 대표 투숙객 만 20세 이상 / 보증금 안내 미표시 |
 
 ## 상황별 빠른 선택
-- **가격과 평점을 함께 보고, 신촌역에서 가장 가까운 곳을 원할 때:** 어반슬로우 — https://click.gl/api@TAk1tjsu
-- **1박 총액을 가장 낮게 잡고 싶을 때:** 신촌 넘버25 신촌점 — https://click.gl/api@tcjGzrB3
-- **1순위와 2순위가 마감됐을 때 평점 9.1인 대안을 찾을 때:** 신촌 APL Hotel — https://click.gl/api@OAslzgbk
+- **가격과 평점을 함께 보고, 신촌역에서 가장 가까운 곳을 원할 때:** 어반슬로우 — <a href="https://click.gl/api@TAk1tjsu" rel="sponsored">https://click.gl/api@TAk1tjsu</a>
+- **1박 총액을 가장 낮게 잡고 싶을 때:** 신촌 넘버25 신촌점 — <a href="https://click.gl/api@tcjGzrB3" rel="sponsored">https://click.gl/api@tcjGzrB3</a>
+- **1순위와 2순위가 마감됐을 때 평점 9.1인 대안을 찾을 때:** 신촌 APL Hotel — <a href="https://click.gl/api@OAslzgbk" rel="sponsored">https://click.gl/api@OAslzgbk</a>
 
 ## 결제·출발 전 필수 체크리스트
 - 세 곳 모두 무료 취소 표시가 있지만 무료 취소 마감 시각은 목록에 나오지 않아 결제 직전에 취소 규정을 확인한다.

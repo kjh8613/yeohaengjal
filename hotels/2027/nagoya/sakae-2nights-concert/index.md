@@ -16,11 +16,13 @@ image:
 
 2027-01-15~01-17 2박, 성인 2인, 객실 1개 기준으로 조회한 3곳의 카드입니다. 질문에는 날짜와 인원이 없어 이 조건을 대표 기준으로 사용했습니다.
 
-![1순위 컴포트 인 나고야 사카에: 호텔 외관 사진 위에 평점 9.1(리뷰 1,141개), 사카에 지하철역 110m, 콤팩트 퀸룸(욕실 포함), 무료 취소, 조식 운영 안 함, 2027.01.15~01.17 2박 세금 포함 380,797원(1박 약 190,399원) 표시.](cards/preview_1_comfort_inn_nagoya_sakae.webp)
+*※ 아래 호텔 이미지와 본문의 링크는 트립닷컴(애드픽) 제휴 링크이며, 링크를 통해 예약이 진행될 경우 작성자에게 소정의 수수료가 지급될 수 있습니다.*
 
-![2순위 산코 인 나고야 니시키: 호텔 외관 사진 위에 평점 8.8(리뷰 416개), 사카에 지하철역 250m, 스탠다드 더블룸(금연), 무료 취소, 체크인 24:00까지, 3곳 중 최저 총액, 2027.01.15~01.17 2박 세금 포함 215,150원(1박 107,575원) 표시.](cards/preview_2_sanco_inn_nagoya_nishiki.webp)
+<a href="https://click.gl/api@X4XZYrRG" rel="sponsored"><img src="/yeohaengjal/hotels/2027/nagoya/sakae-2nights-concert/cards/preview_1_comfort_inn_nagoya_sakae.webp" alt="1순위 컴포트 인 나고야 사카에: 호텔 외관 사진 위에 평점 9.1(리뷰 1,141개), 사카에 지하철역 110m, 콤팩트 퀸룸(욕실 포함), 무료 취소, 조식 운영 안 함, 2027.01.15~01.17 2박 세금 포함 380,797원(1박 약 190,399원) 표시."></a>
 
-![3순위 메이테츠 인 나고야 카나야마 아넥스: 메이테츠 인 간판이 보이는 외관 사진 위에 평점 9.1(리뷰 636개), 카나야마 지하철역 160m, 모더레이트룸 더블 침대(금연), 무료 취소, 체크인 24:00까지, 2027.01.15~01.17 2박 세금 포함 371,930원(1박 185,965원) 표시.](cards/preview_3_meitetsu_inn_nagoya_kanayama_annex.webp)
+<a href="https://click.gl/api@CQ2UKsLA" rel="sponsored"><img src="/yeohaengjal/hotels/2027/nagoya/sakae-2nights-concert/cards/preview_2_sanco_inn_nagoya_nishiki.webp" alt="2순위 산코 인 나고야 니시키: 호텔 외관 사진 위에 평점 8.8(리뷰 416개), 사카에 지하철역 250m, 스탠다드 더블룸(금연), 무료 취소, 체크인 24:00까지, 3곳 중 최저 총액, 2027.01.15~01.17 2박 세금 포함 215,150원(1박 107,575원) 표시."></a>
+
+<a href="https://click.gl/api@S5bCjE7y" rel="sponsored"><img src="/yeohaengjal/hotels/2027/nagoya/sakae-2nights-concert/cards/preview_3_meitetsu_inn_nagoya_kanayama_annex.webp" alt="3순위 메이테츠 인 나고야 카나야마 아넥스: 메이테츠 인 간판이 보이는 외관 사진 위에 평점 9.1(리뷰 636개), 카나야마 지하철역 160m, 모더레이트룸 더블 침대(금연), 무료 취소, 체크인 24:00까지, 2027.01.15~01.17 2박 세금 포함 371,930원(1박 185,965원) 표시."></a>
 
 ## 실시간 3곳 비교표
 *(조회 시각: 2026-12-28 02:11 KST / 통화 KRW / 세금·서비스료 포함 기준 / 성인 2인, 객실 1개)*
@@ -32,9 +34,9 @@ image:
 | 3순위 | 메이테츠 인 나고야 카나야마 아넥스 | 371,930원 (185,965원) | 9.1 (636개) | 카나야마 지하철역 160m | 무료 취소 표시, 마감 시각 미표시 / 체크인 15:00~24:00 / 보증금 없음 |
 
 ## 상황별 빠른 선택
-- **사카에역 바로 근처에서 쇼핑과 공연 동선을 함께 잡고, 평점과 리뷰 수를 우선할 때:** 컴포트 인 나고야 사카에 — https://click.gl/api@X4XZYrRG
-- **사카에역 근처를 유지하면서 2박 총액을 가장 낮게 잡고 싶을 때:** 산코 인 나고야 니시키 — https://click.gl/api@CQ2UKsLA
-- **마지막 날 공항 이동을 생각해 가나야마역 근처를 원할 때:** 메이테츠 인 나고야 카나야마 아넥스 — https://click.gl/api@S5bCjE7y
+- **사카에역 바로 근처에서 쇼핑과 공연 동선을 함께 잡고, 평점과 리뷰 수를 우선할 때:** 컴포트 인 나고야 사카에 — <a href="https://click.gl/api@X4XZYrRG" rel="sponsored">https://click.gl/api@X4XZYrRG</a>
+- **사카에역 근처를 유지하면서 2박 총액을 가장 낮게 잡고 싶을 때:** 산코 인 나고야 니시키 — <a href="https://click.gl/api@CQ2UKsLA" rel="sponsored">https://click.gl/api@CQ2UKsLA</a>
+- **마지막 날 공항 이동을 생각해 가나야마역 근처를 원할 때:** 메이테츠 인 나고야 카나야마 아넥스 — <a href="https://click.gl/api@S5bCjE7y" rel="sponsored">https://click.gl/api@S5bCjE7y</a>
 
 ## 결제·출발 전 필수 체크리스트
 - 세 곳 모두 무료 취소 표시가 있지만 무료 취소 마감 시각은 목록에 나오지 않아 결제 직전에 취소 규정을 확인한다.
